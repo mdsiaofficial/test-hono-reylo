@@ -1,3 +1,4 @@
+/// <reference types="bun-types" />
 import { Hono } from 'hono';
 import { serve } from 'bun';
 import { logger } from './middlewares/logger';
@@ -17,7 +18,7 @@ app.route('/orders', orderRoutes);
 
 app.get('/', (c) => c.json({ message: 'Ecommerce API', version: '1.0.0' }));
 
-const port = Number(process.env.PORT) || 3000;
+const port = Number(Bun.env.PORT) || 3000;
 serve({
   fetch: app.fetch,
   port,
