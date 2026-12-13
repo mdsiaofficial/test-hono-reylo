@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "reylo": {
+      "commit": "5bdf8344230d967aceeefb03298eb489fd3ea9d0",
+      "computedHash": "f90acc5cf1edb8e134c8f5cfab5d336ff181fcf854b6960cfec8111405a5aecc",
+      "skillPath": "skills/reylo/SKILL.md",
+      "source": "reylosql/reylo",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
