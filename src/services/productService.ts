@@ -8,11 +8,11 @@ export const productService = {
     return listProducts.run(db, {});
   },
   async get(id: number) {
-    const [product] = await getProduct.run(db, { id });
+    const product = await getProduct.run(db, { id });
     return product;
   },
   async create(data: { name: string; description?: string; price: number; stock: number }) {
-    const [product] = await createProduct.run(db, data);
+    const product = await createProduct.run(db, data);
     return product;
   },
 };

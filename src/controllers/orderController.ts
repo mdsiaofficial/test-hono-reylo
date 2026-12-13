@@ -1,5 +1,5 @@
 import type { Context } from 'hono';
-import * as orderService from '../services/orderService';
+import { orderService } from '../services/orderService';
 import { sendJson } from '../utils/response';
 import { AppError } from '../utils/error';
 

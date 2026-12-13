@@ -24,4 +24,3 @@ serve({
   hostname: '0.0.0.0',
 });
 console.log(`Ecommerce API running on http://0.0.0.0:${port}`);
-export default app;
